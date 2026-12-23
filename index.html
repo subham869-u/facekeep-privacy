@@ -22,7 +22,8 @@ p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}.soft{color:var(-
 <p class="soft">In effect from 23 December 2026. This policy covers the FaceKeep app for Android, published by Zenin App.</p>
 
 <div class="sum">
-<p><strong>In short:</strong> your face photos, readings and coach chats stay on your phone, encrypted. We have no server that receives them, and we can't see them.</p>
+<p><strong>In short:</strong> your face photos never leave your phone. Your readings and coach chats stay there too, unless you turn on AI answers in the coach.</p>
+<p>AI answers are off until you turn them on. When they are on, your recent messages and readings go through our server to an AI service, which writes the reply.</p>
 <p>Google receives some technical data through the tools the app uses. In the free version, that includes data used to show ads.</p>
 </div>
 
@@ -32,7 +33,7 @@ p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}.soft{color:var(-
 <li><strong>What it measures:</strong> skin evenness, redness, shine, under-eyes, lips and the jaw edge. It also works out an outline of your face and how closely the left and right sides match.</li>
 <li><strong>What it doesn't do:</strong> it doesn't recognise you, check your identity, or compare your face with anyone else's.</li>
 <li><strong>What it keeps:</strong> the readings and the outline. The photo is saved only if "Keep this photo" is on when you finish a scan. You can turn that off each time.</li>
-<li><strong>Who gets it:</strong> nobody. Face photos, outlines and readings are never sent to us, to Google or to advertisers.</li>
+<li><strong>Who gets it:</strong> nobody. Face photos and outlines are never sent to anyone. Readings leave your phone only if you turn on AI answers, as explained below.</li>
 </ul>
 
 <h2>Other information kept on your phone</h2>
@@ -40,15 +41,29 @@ p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}.soft{color:var(-
 <li>Your goals, skin type and the time you set aside each day</li>
 <li>Your own ratings for hair, brows and beard, posture and sleep</li>
 <li>The tasks you complete, your streak and your settings</li>
-<li>Your questions to the coach and its answers. The answers are built into the app, so your questions aren't sent anywhere</li>
+<li>Your questions to the coach and its answers</li>
 </ul>
 <p>FaceKeep has no accounts and doesn't ask for your name, email address or phone number.</p>
 
+<h2>AI answers in the coach</h2>
+<p>The coach has answers built into the app, and those send nothing. You can also turn on AI answers. The app asks you first, and you can turn them off at any time in Settings.</p>
+<p>When AI answers are on, each question sends:</p>
+<ul>
+<li><strong>What:</strong> your recent coach messages, skin type, goals and latest readings, including your own ratings for things like sleep. Never your photos, name or email address. Please don't type personal details into the chat.</li>
+<li><strong>Where:</strong> to our server, which runs on Cloudflare. It passes them to OpenRouter, which passes them to a company that runs the AI model, such as Anthropic, OpenAI, Google, Amazon or Microsoft. These companies may process the data outside your country.</li>
+<li><strong>What is kept:</strong> our server doesn't store or log your messages. We tell OpenRouter to use only AI providers that don't keep them or train on them.</li>
+<li><strong>Your IP address:</strong> our server uses it to limit how many questions one connection can ask. We store a scrambled code made from it, not the address itself, and delete the code within about a day.</li>
+</ul>
+<p>If a question sounds like you are in distress, the app answers it on your phone and doesn't send that question by itself. It could still be included as an earlier message if you go on to ask something else.</p>
+<p><strong>Reporting an answer:</strong> if you tap "Report this answer", we receive that question and answer so we can review them. We delete them after 90 days. Our database backups can hold deleted entries for up to 30 days more.</p>
+<p>AI answers can be wrong. They aren't medical advice.</p>
+<p>See the privacy policies of <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> and <a href="https://openrouter.ai/privacy">OpenRouter</a>.</p>
+
 <h2>How it is protected</h2>
-<p>Everything above is encrypted with AES-256. The key is held in your phone's Android Keystore. The app also keeps this data out of Android's cloud backups and phone-to-phone transfers, so it won't move to a new phone.</p>
+<p>Everything kept on your phone is encrypted with AES-256. The key is held in your phone's Android Keystore. The app also keeps this data out of Android's cloud backups and phone-to-phone transfers, so it won't move to a new phone. Data sent for AI answers is encrypted on its way.</p>
 
 <h2>What Google receives</h2>
-<p>FaceKeep uses three Google services. Data they collect is encrypted while it is sent.</p>
+<p>FaceKeep uses three Google services, whether or not AI answers are on. Data they collect is encrypted while it is sent.</p>
 <div class="wrap"><table>
 <tr><th>Service</th><th>What it collects</th><th>Why</th></tr>
 <tr><td><strong>Google AdMob</strong><br>Free version only</td><td>IP address, which can suggest your approximate location. Advertising ID and similar identifiers. How you interact with the app and its ads, such as opening the app or tapping an ad. Technical data such as crash logs and launch time.</td><td>To show and measure ads, for analytics and to prevent fraud</td></tr>
@@ -56,7 +71,7 @@ p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}.soft{color:var(-
 <tr><td><strong>Google Play Billing</strong></td><td>Google handles your payment. The app only learns whether you have an active FaceKeep Pro subscription. It never sees your card details.</td><td>To sell and unlock FaceKeep Pro</td></tr>
 </table></div>
 <p style="margin-top:14px">Google explains how it uses this data in its <a href="https://policies.google.com/privacy">privacy policy</a> and on its page about <a href="https://policies.google.com/technologies/partner-sites">apps that use Google services</a>.</p>
-<p>We don't sell your photos, readings or chats, and we don't share them with anyone.</p>
+<p>We don't sell your photos, readings or chats, and we never use them for ads. We share readings and chats only to give you AI answers, as described above.</p>
 
 <h2>Ads and your choices</h2>
 <p>The free version shows banner ads. You can reset or delete your advertising ID in your phone's settings, usually under Privacy, then Ads. You can also change how Google personalises ads in <a href="https://myadcenter.google.com/">My Ad Center</a>. FaceKeep Pro has no ads, and the ad service doesn't start for subscribers.</p>
@@ -65,7 +80,7 @@ p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}.soft{color:var(-
 <ul>
 <li><strong>Camera:</strong> to take a scan. You can pick a photo instead.</li>
 <li><strong>Notifications:</strong> only if you turn on the daily reminder.</li>
-<li><strong>Internet and network state:</strong> for ads, subscriptions and the Google services above.</li>
+<li><strong>Internet and network state:</strong> for AI answers, ads, subscriptions and the Google services above.</li>
 <li><strong>Advertising ID and basic phone state:</strong> used by the ad service.</li>
 </ul>
 
@@ -76,7 +91,7 @@ p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}.soft{color:var(-
 <li><strong>Coach chat:</strong> Settings, then "Clear coach chat".</li>
 <li><strong>Everything:</strong> Settings, then "Delete all my data". Uninstalling the app also removes it.</li>
 </ul>
-<p>Deleted data can't be recovered, because we have no copy. Deleting it doesn't cancel a subscription. You can do that in Google Play. Google keeps the data it collects for the periods set out in its own privacy policy.</p>
+<p>Data deleted from your phone can't be recovered. Reports you sent us are deleted after 90 days, or sooner if you write to us. Deleting it doesn't cancel a subscription. You can do that in Google Play. Google keeps the data it collects for the periods set out in its own privacy policy.</p>
 
 <h2>Age limit</h2>
 <p>FaceKeep is for people aged 18 and over. It isn't meant for children.</p>
